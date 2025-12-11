@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/easyseq/static/css/main.0081a2e3.css",
+    "main.js": "/easyseq/static/js/main.0809afe9.js",
+    "static/js/453.225995c9.chunk.js": "/easyseq/static/js/453.225995c9.chunk.js",
+    "index.html": "/easyseq/index.html",
+    "main.0081a2e3.css.map": "/easyseq/static/css/main.0081a2e3.css.map",
+    "main.0809afe9.js.map": "/easyseq/static/js/main.0809afe9.js.map",
+    "453.225995c9.chunk.js.map": "/easyseq/static/js/453.225995c9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0081a2e3.css",
+    "static/js/main.0809afe9.js"
+  ]
+}
